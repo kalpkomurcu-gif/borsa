@@ -1,16 +1,16 @@
-# Gunluk Tarama — 27.11.2026
+# Gunluk Tarama — 30.11.2026
 
-Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-11-27 23:43
+Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-01 06:05
 
-**Taranan gun (kapanis): 27.11.2026**
+**Taranan gun (kapanis): 30.11.2026**
 
-> ⚠️ **100 hissenin 27.11.2026 verisi yok**, taramaya alinmadilar. Parantez ici o hissenin son veri gunu: AEFES(26.11), AKBNK(26.11), AKSA(26.11), AKSEN(26.11), ALARK(26.11), ALTNY(26.11), ANSGR(26.11), ARCLK(26.11), ASELS(26.11), ASTOR(26.11), BALSU(26.11), BERA(26.11), BIMAS(26.11), BRSAN(26.11), BRYAT(26.11), BSOKE(26.11), BTCIM(26.11), CANTE(26.11), CCOLA(26.11), CIMSA(26.11) .... Bu hisseler icin eski bir barin fiyatini bugunku gibi raporlamaktansa listeden cikarmak dogru olan.
+> ⚠️ **100 hissenin 30.11.2026 verisi yok**, taramaya alinmadilar. Parantez ici o hissenin son veri gunu: AEFES(27.11), AKBNK(27.11), AKSA(27.11), AKSEN(27.11), ALARK(27.11), ALTNY(27.11), ANSGR(27.11), ARCLK(27.11), ASELS(27.11), ASTOR(27.11), BALSU(27.11), BERA(27.11), BIMAS(27.11), BRSAN(27.11), BRYAT(27.11), BSOKE(27.11), BTCIM(27.11), CANTE(27.11), CCOLA(27.11), CIMSA(27.11) .... Bu hisseler icin eski bir barin fiyatini bugunku gibi raporlamaktansa listeden cikarmak dogru olan.
 
 Fiyatlar **ham** (duzeltilmemis) kapanistir; aracı kurum ekranindaki fiyatla ayni olmalidir. Gostergeler ise bolunme/bedelsiz duzeltmesi yapilmis seri uzerinde hesaplanir.
 
 ## 🟢 ALIM LISTESI — 0 hisse
 
-**27.11.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
+**30.11.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
 
 Bugun tetiklenen hisse yok — **alim yok.**
 
