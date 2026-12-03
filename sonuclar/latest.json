@@ -1,27 +1,8 @@
 {
-  "tarih": "2026-12-02 13:14",
+  "tarih": "2026-12-03 17:27",
   "kriterler": "MACD > Sinyal (al kesisimi), RSI > 50, MA5 > MA21, ADX(14) > 25 (her gun), Hacim > son 20 gunun ortalama hacmi (giriste), Son 20 gunluk baz genisligi < %30 (giriste)",
   "taranan_hisse_sayisi": 100,
   "aktif_sinyaller": [],
-  "listeden_cikanlar": [
-    {
-      "hisse": "PGSUS",
-      "giris_tarih": "2026-11-06",
-      "giris_fiyat": 141.6,
-      "cikis_tarih": "2026-11-26",
-      "cikis_fiyat": 151.4,
-      "getiri": 6.9,
-      "gun": 14
-    },
-    {
-      "hisse": "THYAO",
-      "giris_tarih": "2026-11-06",
-      "giris_fiyat": 299.25,
-      "cikis_tarih": "2026-11-26",
-      "cikis_fiyat": 309.75,
-      "getiri": 3.5,
-      "gun": 14
-    }
-  ],
+  "listeden_cikanlar": [],
   "veri_alinamayan": []
 }
