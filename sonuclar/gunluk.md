@@ -1,28 +1,33 @@
-# Gunluk Tarama — 30.11.2026
+# Gunluk Tarama — 03.12.2026
 
-Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-01 06:05
+Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-03 17:28
 
-**Taranan gun (kapanis): 30.11.2026**
-
-> ⚠️ **100 hissenin 30.11.2026 verisi yok**, taramaya alinmadilar. Parantez ici o hissenin son veri gunu: AEFES(27.11), AKBNK(27.11), AKSA(27.11), AKSEN(27.11), ALARK(27.11), ALTNY(27.11), ANSGR(27.11), ARCLK(27.11), ASELS(27.11), ASTOR(27.11), BALSU(27.11), BERA(27.11), BIMAS(27.11), BRSAN(27.11), BRYAT(27.11), BSOKE(27.11), BTCIM(27.11), CANTE(27.11), CCOLA(27.11), CIMSA(27.11) .... Bu hisseler icin eski bir barin fiyatini bugunku gibi raporlamaktansa listeden cikarmak dogru olan.
+**Taranan gun (kapanis): 03.12.2026**
 
 Fiyatlar **ham** (duzeltilmemis) kapanistir; aracı kurum ekranindaki fiyatla ayni olmalidir. Gostergeler ise bolunme/bedelsiz duzeltmesi yapilmis seri uzerinde hesaplanir.
 
 ## 🟢 ALIM LISTESI — 0 hisse
 
-**30.11.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
+**03.12.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
 
 Bugun tetiklenen hisse yok — **alim yok.**
 
 Bu normaldir. 5 yillik olcumde erken_dar stratejisi 360 sinyal uretti, yani ortalama ayda ~6. Sinyalsiz gunler cogunluktadir; sinyal uretmek icin kriter gevsetmek sistemi bozar.
 
-## 🟡 Izleme listesi (0) — bilgi amacli
+## 🟡 Izleme listesi (4) — bilgi amacli
 
 Kurulum tamam (dar baz + zirveye yakin), tetik gelmedi. **Buradan alim YAPILMAZ** — alim listesi yukaridaki.
 
 Bu liste sadece "hangi hisseler kurulmus durumda" sorusunu cevaplar. Alim seviyesine yakin olmak sinyal degildir: hacim ve tepede kapanis o gun ayrica gerceklesmeli ve bu ancak kapanista belli olur.
 
-Kurulumu tamamlanmis hisse yok.
+| Hisse | Bugunku fiyat | **ALIM SEVIYESI** | Uzaklik | Stop (bu seviyeden) | Eksik kriter | Baz gen. |
+|---|---|---|---|---|---|---|
+| **ENERY** | 15.05 | **14.95** | -0.7% | 14.00 | rvol2 | 10.4% |
+| **ALARK** | 107.80 | **111.50** | 3.4% | 103.41 | kirilim, rvol2, tepede_kapanis | 13.1% |
+| **THYAO** | 319.00 | **333.50** | 4.5% | 315.22 | kirilim, rvol2, tepede_kapanis | 15.8% |
+| **TAVHL** | 293.00 | **311.00** | 6.1% | 290.32 | kirilim, rvol2, tepede_kapanis | 12.5% |
+
+_Kirilim seviyesine %10'den uzak 4 hisse listeden cikarildi (tek gunde o mesafeyi kapatmasi beklenmez): BIMAS, MPARK, GARAN, KCHOL_
 
 ## Nasil kullanilir
 
