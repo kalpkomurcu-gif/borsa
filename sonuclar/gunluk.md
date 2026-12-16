@@ -1,10 +1,10 @@
 # Gunluk Tarama — 14.12.2026
 
-Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-15 12:11
+Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-16 07:28
 
-**Taranan gun (kapanis): 14.12.2026**
+**Taranan gun (kapanis): 14.12.2026**  ⚠️ bugunden 2 gun eski — piyasa kapaliysa normal, degilse veri gecikmesi var
 
-> 15.12.2026 bari tamamlanmamisti (seans suruyor), elendi. Tarama son KAPANAN gune gore: **14.12.2026**.
+> 16.12.2026 bari tamamlanmamisti (seans suruyor), elendi. Tarama son KAPANAN gune gore: **14.12.2026**.
 
 Fiyatlar **ham** (duzeltilmemis) kapanistir; aracı kurum ekranindaki fiyatla ayni olmalidir. Gostergeler ise bolunme/bedelsiz duzeltmesi yapilmis seri uzerinde hesaplanir.
 
