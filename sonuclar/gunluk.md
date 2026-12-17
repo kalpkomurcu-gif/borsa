@@ -1,28 +1,37 @@
-# Gunluk Tarama — 16.12.2026
+# Gunluk Tarama — 17.12.2026
 
-Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-16 22:45
+Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-17 19:57
 
-**Taranan gun (kapanis): 16.12.2026**
-
-> ⚠️ **100 hissenin 16.12.2026 verisi yok**, taramaya alinmadilar. Parantez ici o hissenin son veri gunu: AEFES(15.12), AKBNK(15.12), AKSA(15.12), AKSEN(15.12), ALARK(15.12), ALTNY(15.12), ANSGR(15.12), ARCLK(15.12), ASELS(15.12), ASTOR(15.12), BALSU(15.12), BERA(15.12), BIMAS(15.12), BRSAN(15.12), BRYAT(15.12), BSOKE(15.12), BTCIM(15.12), CANTE(15.12), CCOLA(15.12), CIMSA(15.12) .... Bu hisseler icin eski bir barin fiyatini bugunku gibi raporlamaktansa listeden cikarmak dogru olan.
+**Taranan gun (kapanis): 17.12.2026**
 
 Fiyatlar **ham** (duzeltilmemis) kapanistir; aracı kurum ekranindaki fiyatla ayni olmalidir. Gostergeler ise bolunme/bedelsiz duzeltmesi yapilmis seri uzerinde hesaplanir.
 
 ## 🟢 ALIM LISTESI — 0 hisse
 
-**16.12.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
+**17.12.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
 
 Bugun tetiklenen hisse yok — **alim yok.**
 
 Bu normaldir. 5 yillik olcumde erken_dar stratejisi 360 sinyal uretti, yani ortalama ayda ~6. Sinyalsiz gunler cogunluktadir; sinyal uretmek icin kriter gevsetmek sistemi bozar.
 
-## 🟡 Izleme listesi (0) — bilgi amacli
+## 🟡 Izleme listesi (10) — bilgi amacli
 
 Kurulum tamam (dar baz + zirveye yakin), tetik gelmedi. **Buradan alim YAPILMAZ** — alim listesi yukaridaki.
 
 Bu liste sadece "hangi hisseler kurulmus durumda" sorusunu cevaplar. Alim seviyesine yakin olmak sinyal degildir: hacim ve tepede kapanis o gun ayrica gerceklesmeli ve bu ancak kapanista belli olur.
 
-Kurulumu tamamlanmis hisse yok.
+| Hisse | Bugunku fiyat | **ALIM SEVIYESI** | Uzaklik | Stop (bu seviyeden) | Eksik kriter | Baz gen. |
+|---|---|---|---|---|---|---|
+| **ENERY** | 16.26 | **16.16** | -0.6% | 15.46 | rvol2 | 17.5% |
+| **ENJSA** | 106.00 | **115.00** | 8.5% | 107.85 | kirilim | 15.0% |
+| **BIMAS** | 392.25 | **397.00** | 1.2% | 374.74 | kirilim, rvol2 | 10.8% |
+| **BRSAN** | 697.00 | **706.50** | 1.4% | 655.72 | kirilim, rvol2 | 17.5% |
+| **ALARK** | 105.60 | **111.50** | 5.6% | 103.90 | kirilim, rvol2 | 13.0% |
+| **THYAO** | 331.00 | **340.25** | 2.8% | 321.12 | kirilim, rvol2, tepede_kapanis | 12.1% |
+| **MPARK** | 442.00 | **458.75** | 3.8% | 430.02 | kirilim, rvol2, tepede_kapanis | 11.7% |
+| **CCOLA** | 80.20 | **83.75** | 4.4% | 78.28 | kirilim, rvol2, tepede_kapanis | 14.3% |
+| **GARAN** | 138.70 | **148.50** | 7.1% | 140.14 | kirilim, rvol2, tepede_kapanis | 11.1% |
+| **TUPRS** | 328.25 | **356.00** | 8.5% | 331.34 | kirilim, rvol2, tepede_kapanis | 13.6% |
 
 ## Nasil kullanilir
 
