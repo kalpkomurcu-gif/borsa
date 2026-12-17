@@ -1,13 +1,14 @@
-# BIST 100 Tarama — 2026-12-16 22:44
+# BIST 100 Tarama — 2026-12-17 19:55
 
 Kriterler: MACD > Sinyal (al kesisimi), RSI > 50, MA5 > MA21, ADX(14) > 25 (her gun), Hacim > son 20 gunun ortalama hacmi (giriste), Son 20 gunluk baz genisligi < %30 (giriste)
-Taranan: 100 hisse | Listede: 1 | Son 7 gunde cikan: 0
+Taranan: 100 hisse | Listede: 2 | Son 7 gunde cikan: 0
 
-## 🟢 Aktif Sinyaller (1)
+## 🟢 Aktif Sinyaller (2)
 
 | Hisse | Giris Tarihi | Giris Fiyati | Guncel Fiyat | Getiri % | Gun |
 |---|---|---|---|---|---|
-| PGSUS | 15.12.2026 | 165.4 | 165.4 | +0.0% | 1 |
+| PGSUS | 15.12.2026 | 165.4 | 165.6 | +0.1% | 3 |
+| DOHOL | 16.12.2026 | 18.01 | 17.87 | -0.8% | 2 |
 
 ## 🔴 Listeden Cikanlar — Son 7 Gun (0)
 
