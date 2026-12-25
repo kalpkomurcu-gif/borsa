@@ -1,20 +1,20 @@
-# Gunluk Tarama — 24.12.2026
+# Gunluk Tarama — 25.12.2026
 
-Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-24 20:50
+Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-25 20:50
 
-**Taranan gun (kapanis): 24.12.2026**
+**Taranan gun (kapanis): 25.12.2026**
 
 Fiyatlar **ham** (duzeltilmemis) kapanistir; aracı kurum ekranindaki fiyatla ayni olmalidir. Gostergeler ise bolunme/bedelsiz duzeltmesi yapilmis seri uzerinde hesaplanir.
 
 ## 🟢 ALIM LISTESI — 0 hisse
 
-**24.12.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
+**25.12.2026 kapanisinda tum kriterler saglandi. Bu hisseler ERTESI ISLEM GUNU ACILISTA alinir.**
 
 Bugun tetiklenen hisse yok — **alim yok.**
 
 Bu normaldir. 5 yillik olcumde erken_dar stratejisi 360 sinyal uretti, yani ortalama ayda ~6. Sinyalsiz gunler cogunluktadir; sinyal uretmek icin kriter gevsetmek sistemi bozar.
 
-## 🟡 Izleme listesi (11) — bilgi amacli
+## 🟡 Izleme listesi (10) — bilgi amacli
 
 Kurulum tamam (dar baz + zirveye yakin), tetik gelmedi. **Buradan alim YAPILMAZ** — alim listesi yukaridaki.
 
@@ -22,17 +22,16 @@ Bu liste sadece "hangi hisseler kurulmus durumda" sorusunu cevaplar. Alim seviye
 
 | Hisse | Bugunku fiyat | **ALIM SEVIYESI** | Uzaklik | Stop (bu seviyeden) | Eksik kriter | Baz gen. |
 |---|---|---|---|---|---|---|
-| **ASELS** | 365.25 | **365.75** | 0.1% | 341.52 | kirilim, rvol2 | 16.1% |
-| **BIMAS** | 394.75 | **399.75** | 1.3% | 379.49 | kirilim, rvol2 | 12.3% |
-| **MPARK** | 438.50 | **458.75** | 4.6% | 431.33 | kirilim, tepede_kapanis | 11.7% |
-| **THYAO** | 340.25 | **343.75** | 1.0% | 325.15 | kirilim, rvol2, tepede_kapanis | 13.3% |
-| **TUPRS** | 348.25 | **356.00** | 2.2% | 332.68 | kirilim, rvol2, tepede_kapanis | 12.7% |
-| **GARAN** | 140.70 | **144.00** | 2.3% | 136.34 | kirilim, rvol2, tepede_kapanis | 7.7% |
-| **BRSAN** | 670.00 | **706.50** | 5.4% | 659.75 | kirilim, rvol2, tepede_kapanis | 12.7% |
-| **ENJSA** | 105.00 | **110.90** | 5.6% | 104.34 | kirilim, rvol2, tepede_kapanis | 10.9% |
-| **ALARK** | 104.90 | **111.50** | 6.3% | 104.54 | kirilim, rvol2, tepede_kapanis | 11.6% |
-| **KCHOL** | 180.80 | **194.60** | 7.6% | 185.16 | kirilim, rvol2, tepede_kapanis | 9.4% |
-| **CCOLA** | 76.40 | **83.75** | 9.6% | 78.55 | kirilim, rvol2, tepede_kapanis | 12.9% |
+| **MPARK** | 448.00 | **458.75** | 2.4% | 430.37 | kirilim, tepede_kapanis | 11.7% |
+| **BRSAN** | 675.50 | **706.50** | 4.6% | 660.84 | kirilim, rvol2 | 12.7% |
+| **ASELS** | 364.25 | **367.50** | 0.9% | 343.95 | kirilim, rvol2, tepede_kapanis | 15.7% |
+| **BIMAS** | 393.00 | **399.75** | 1.7% | 380.12 | kirilim, rvol2, tepede_kapanis | 11.4% |
+| **THYAO** | 337.25 | **344.75** | 2.2% | 326.58 | kirilim, rvol2, tepede_kapanis | 13.6% |
+| **GARAN** | 139.70 | **144.00** | 3.1% | 136.55 | kirilim, rvol2, tepede_kapanis | 7.7% |
+| **TUPRS** | 345.25 | **356.00** | 3.1% | 333.30 | kirilim, rvol2, tepede_kapanis | 12.7% |
+| **ENJSA** | 104.70 | **110.90** | 5.9% | 104.58 | kirilim, rvol2, tepede_kapanis | 10.9% |
+| **ALARK** | 105.20 | **111.50** | 6.0% | 104.73 | kirilim, rvol2, tepede_kapanis | 11.6% |
+| **CCOLA** | 76.35 | **83.75** | 9.7% | 78.75 | kirilim, rvol2, tepede_kapanis | 12.4% |
 
 ## Nasil kullanilir
 
