@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-29 00:16",
+  "tarih": "2026-12-29 21:54",
   "kriterler": "MACD > Sinyal (al kesisimi), RSI > 50, MA5 > MA21, ADX(14) > 25 (her gun), Hacim > son 20 gunun ortalama hacmi (giriste), Son 20 gunluk baz genisligi < %30 (giriste)",
   "taranan_hisse_sayisi": 100,
   "aktif_sinyaller": [
@@ -7,35 +7,37 @@
       "hisse": "ISCTR",
       "giris_tarih": "2026-12-24",
       "giris_fiyat": 12.98,
-      "guncel_fiyat": 13.6,
-      "getiri": 4.8,
-      "gun": 2
+      "guncel_fiyat": 13.53,
+      "getiri": 4.2,
+      "gun": 3
     },
     {
       "hisse": "DOHOL",
       "giris_tarih": "2026-12-16",
       "giris_fiyat": 18.01,
-      "guncel_fiyat": 18.76,
-      "getiri": 4.2,
-      "gun": 8
+      "guncel_fiyat": 18.6,
+      "getiri": 3.3,
+      "gun": 9
     },
     {
       "hisse": "HALKB",
       "giris_tarih": "2026-12-24",
       "giris_fiyat": 38.52,
-      "guncel_fiyat": 38.9,
-      "getiri": 1.0,
-      "gun": 2
-    },
+      "guncel_fiyat": 39.24,
+      "getiri": 1.9,
+      "gun": 3
+    }
+  ],
+  "listeden_cikanlar": [
     {
       "hisse": "PGSUS",
       "giris_tarih": "2026-12-15",
       "giris_fiyat": 165.4,
-      "guncel_fiyat": 164.0,
-      "getiri": -0.8,
+      "cikis_tarih": "2026-12-28",
+      "cikis_fiyat": 162.5,
+      "getiri": -1.8,
       "gun": 9
     }
   ],
-  "listeden_cikanlar": [],
   "veri_alinamayan": []
 }
