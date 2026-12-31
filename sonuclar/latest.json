@@ -1,34 +1,124 @@
 {
-  "tarih": "2026-12-29 21:54",
+  "tarih": "2026-12-31 21:30",
   "kriterler": "MACD > Sinyal (al kesisimi), RSI > 50, MA5 > MA21, ADX(14) > 25 (her gun), Hacim > son 20 gunun ortalama hacmi (giriste), Son 20 gunluk baz genisligi < %30 (giriste)",
   "taranan_hisse_sayisi": 100,
   "aktif_sinyaller": [
     {
-      "hisse": "ISCTR",
-      "giris_tarih": "2026-12-24",
-      "giris_fiyat": 12.98,
-      "guncel_fiyat": 13.53,
-      "getiri": 4.2,
-      "gun": 3
-    },
-    {
       "hisse": "DOHOL",
       "giris_tarih": "2026-12-16",
       "giris_fiyat": 18.01,
-      "guncel_fiyat": 18.6,
-      "getiri": 3.3,
-      "gun": 9
+      "guncel_fiyat": 19.24,
+      "getiri": 6.8,
+      "gun": 11
+    },
+    {
+      "hisse": "ALTNY",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 12.82,
+      "guncel_fiyat": 13.61,
+      "getiri": 6.2,
+      "gun": 2
+    },
+    {
+      "hisse": "ISCTR",
+      "giris_tarih": "2026-12-24",
+      "giris_fiyat": 12.98,
+      "guncel_fiyat": 13.77,
+      "getiri": 6.1,
+      "gun": 5
     },
     {
       "hisse": "HALKB",
       "giris_tarih": "2026-12-24",
       "giris_fiyat": 38.52,
-      "guncel_fiyat": 39.24,
-      "getiri": 1.9,
-      "gun": 3
+      "guncel_fiyat": 40.76,
+      "getiri": 5.8,
+      "gun": 5
+    },
+    {
+      "hisse": "SKBNK",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 3.38,
+      "guncel_fiyat": 3.54,
+      "getiri": 4.7,
+      "gun": 2
+    },
+    {
+      "hisse": "FENER",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 1.92,
+      "guncel_fiyat": 1.99,
+      "getiri": 3.6,
+      "gun": 2
+    },
+    {
+      "hisse": "SISE",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 31.7,
+      "guncel_fiyat": 32.12,
+      "getiri": 1.3,
+      "gun": 2
+    },
+    {
+      "hisse": "ANSGR",
+      "giris_tarih": "2026-12-30",
+      "giris_fiyat": 22.98,
+      "guncel_fiyat": 22.98,
+      "getiri": 0.0,
+      "gun": 1
+    },
+    {
+      "hisse": "ECILC",
+      "giris_tarih": "2026-12-30",
+      "giris_fiyat": 45.54,
+      "guncel_fiyat": 45.54,
+      "getiri": 0.0,
+      "gun": 1
+    },
+    {
+      "hisse": "EKGYO",
+      "giris_tarih": "2026-12-30",
+      "giris_fiyat": 15.9,
+      "guncel_fiyat": 15.9,
+      "getiri": 0.0,
+      "gun": 1
+    },
+    {
+      "hisse": "PGSUS",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 168.2,
+      "guncel_fiyat": 168.2,
+      "getiri": 0.0,
+      "gun": 2
+    },
+    {
+      "hisse": "TSKB",
+      "giris_tarih": "2026-12-30",
+      "giris_fiyat": 8.96,
+      "guncel_fiyat": 8.96,
+      "getiri": 0.0,
+      "gun": 1
     }
   ],
   "listeden_cikanlar": [
+    {
+      "hisse": "TCELL",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 83.25,
+      "cikis_tarih": "2026-12-30",
+      "cikis_fiyat": 83.2,
+      "getiri": -0.1,
+      "gun": 1
+    },
+    {
+      "hisse": "YKBNK",
+      "giris_tarih": "2026-12-29",
+      "giris_fiyat": 34.32,
+      "cikis_tarih": "2026-12-30",
+      "cikis_fiyat": 34.56,
+      "getiri": 0.7,
+      "gun": 1
+    },
     {
       "hisse": "PGSUS",
       "giris_tarih": "2026-12-15",
