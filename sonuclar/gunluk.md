@@ -1,10 +1,8 @@
 # Gunluk Tarama — 31.12.2026
 
-Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2026-12-31 21:31
+Strateji: **erken_dar** | Evren: BIST 100 | Rapor: 2027-01-01 21:49
 
 **Taranan gun (kapanis): 31.12.2026**
-
-> ⚠️ **100 hissenin 31.12.2026 verisi yok**, taramaya alinmadilar. Parantez ici o hissenin son veri gunu: AEFES(30.12), AKBNK(30.12), AKSA(30.12), AKSEN(30.12), ALARK(30.12), ALTNY(30.12), ANSGR(30.12), ARCLK(30.12), ASELS(30.12), ASTOR(30.12), BALSU(30.12), BERA(30.12), BIMAS(30.12), BRSAN(30.12), BRYAT(30.12), BSOKE(30.12), BTCIM(30.12), CANTE(30.12), CCOLA(30.12), CIMSA(30.12) .... Bu hisseler icin eski bir barin fiyatini bugunku gibi raporlamaktansa listeden cikarmak dogru olan.
 
 Fiyatlar **ham** (duzeltilmemis) kapanistir; aracı kurum ekranindaki fiyatla ayni olmalidir. Gostergeler ise bolunme/bedelsiz duzeltmesi yapilmis seri uzerinde hesaplanir.
 
@@ -16,13 +14,25 @@ Bugun tetiklenen hisse yok — **alim yok.**
 
 Bu normaldir. 5 yillik olcumde erken_dar stratejisi 360 sinyal uretti, yani ortalama ayda ~6. Sinyalsiz gunler cogunluktadir; sinyal uretmek icin kriter gevsetmek sistemi bozar.
 
-## 🟡 Izleme listesi (0) — bilgi amacli
+## 🟡 Izleme listesi (9) — bilgi amacli
 
 Kurulum tamam (dar baz + zirveye yakin), tetik gelmedi. **Buradan alim YAPILMAZ** — alim listesi yukaridaki.
 
 Bu liste sadece "hangi hisseler kurulmus durumda" sorusunu cevaplar. Alim seviyesine yakin olmak sinyal degildir: hacim ve tepede kapanis o gun ayrica gerceklesmeli ve bu ancak kapanista belli olur.
 
-Kurulumu tamamlanmis hisse yok.
+| Hisse | Bugunku fiyat | **ALIM SEVIYESI** | Uzaklik | Stop (bu seviyeden) | Eksik kriter | Baz gen. |
+|---|---|---|---|---|---|---|
+| **TUPRS** | 374.50 | **365.00** | -2.5% | 341.63 | rvol2 | 15.5% |
+| **ENJSA** | 114.50 | **113.50** | -0.9% | 106.91 | rvol2 | 13.5% |
+| **BIMAS** | 417.00 | **410.25** | -1.6% | 389.83 | rvol2, tepede_kapanis | 13.9% |
+| **THYAO** | 344.00 | **345.00** | 0.3% | 327.42 | kirilim, rvol2 | 12.5% |
+| **ALARK** | 109.20 | **110.40** | 1.1% | 103.52 | kirilim, rvol2 | 10.5% |
+| **KCHOL** | 186.70 | **192.50** | 3.1% | 183.38 | kirilim, rvol2 | 8.6% |
+| **CCOLA** | 79.00 | **83.75** | 6.0% | 79.05 | kirilim, rvol2 | 12.4% |
+| **GARAN** | 142.00 | **144.20** | 1.5% | 136.72 | kirilim, rvol2, tepede_kapanis | 7.9% |
+| **MPARK** | 460.00 | **468.00** | 1.7% | 440.03 | kirilim, rvol2, tepede_kapanis | 13.9% |
+
+_Kirilim seviyesine %10'den uzak 1 hisse listeden cikarildi (tek gunde o mesafeyi kapatmasi beklenmez): BRSAN_
 
 ## Nasil kullanilir
 
